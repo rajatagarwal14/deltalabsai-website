@@ -393,7 +393,6 @@ export default function WhatsappAudit() {
               {[
                 { n: "~70%", l: "Recovery rate assumed in this estimate" },
                 { n: "Text", l: "WhatsApp automation, no voice or video" },
-                { n: "2 weeks", l: "Target setup time" },
                 { n: "Beta", l: "In active development, early access open" },
               ].map(({ n, l }) => (
                 <div key={l} style={{ textAlign: "center", flex: 1, minWidth: 100 }}>
