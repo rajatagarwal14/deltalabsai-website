@@ -98,10 +98,10 @@ export default function DentalPage() {
         <F>
           <div style={{ display: "inline-block", padding: "6px 16px", borderRadius: 20, background: "#f0fdf4", color: "#16a34a", fontSize: 13, fontWeight: 600, marginBottom: 24 }}>Built for Independent Dental Clinics</div>
           <h1 style={{ fontSize: "clamp(32px, 5vw, 52px)", fontWeight: 800, lineHeight: 1.1, letterSpacing: -1.5, margin: "0 0 20px" }}>
-            WhatsApp Booking and Appointment Reminders <br />for Dental Clinics
+            A Dental AI Chatbot That Books <br />Appointments on WhatsApp
           </h1>
           <p style={{ fontSize: 18, color: "#52525b", maxWidth: 600, margin: "0 auto 32px", lineHeight: 1.6 }}>
-            Patients book on WhatsApp, get reminded before their visit, and your front desk stops chasing confirmations. Built and run by Delta Labs AI for independent and small clinics.
+            Patients message your clinic, the chatbot offers open times from each doctor's calendar and books the visit, and reminders go out before it. Built and run by Delta Labs AI for independent and small clinics.
           </p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
             <Btn href={MAIL}>Send a short written enquiry <Ic.Arr /></Btn>
