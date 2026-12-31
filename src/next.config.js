@@ -70,8 +70,23 @@ const nextConfig = {
       { source: "/smilecrm/guntur", destination: "/smilecrm", permanent: true },
     ];
   },
+  // Bid Desk (static tender tool, separate Vercel project) served under /biddesk.
+  async rewrites() {
+    return [
+      { source: "/biddesk", destination: "https://bid-desk-private.vercel.app/" },
+      { source: "/biddesk/:path*", destination: "https://bid-desk-private.vercel.app/:path*" },
+    ];
+  },
   async headers() {
     return [
+      {
+        source: "/biddesk/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
+        source: "/biddesk",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
       {
         source: "/(.*)",
         headers: [
